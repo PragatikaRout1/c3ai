@@ -1,0 +1,227 @@
+{
+  "id": "0331298c-c231-442d-9013-954e63c711c3",
+  "initialPrompt": "Create a website inspired by https://c3.ai/",
+  "siteName": "c3.ai",
+  "brandBook": {
+    "tones": [
+      "calm",
+      "trustworthy",
+      "professional",
+      "clean",
+      "modern",
+      "eco-friendly",
+      "precise",
+      "approachable",
+      "minimal",
+      "fresh"
+    ],
+    "designStyle": {
+      "primaryStyle": [
+        "Minimalism",
+        "Modern"
+      ],
+      "supportingStyles": [
+        "Eco-friendly",
+        "Tech-focused",
+        "Clean Typography"
+      ]
+    },
+    "toneOfVoice": "Professional, trustworthy, and forward-thinking with a focus on sustainability and innovation. The tone is calm, precise, and approachable, reflecting a brand that is both technologically advanced and environmentally conscious.",
+    "graphicElements": {
+      "icons": "Icons are minimal, line-based, and use the 'primary' color to maintain consistency and clarity. They are simple and functional, supporting navigation and interaction without distraction.",
+      "stickers": "Stickers or badges, such as the 'Top 20' label, use the 'secondary' background with 'primary' text and rounded corners, maintaining the brand's clean and approachable style.",
+      "illustrations": "No prominent illustrations are used; the design relies on realistic photography with natural colors, which are excluded from the core palette."
+    },
+    "designSummary": "The design features a minimalistic and spacious layout with a soft off-white background that creates a calm and neutral canvas. The primary color is a deep forest green used consistently for headings, text, icons, and buttons, conveying reliability and eco-consciousness. A lighter pastel green serves as a secondary color for backgrounds and highlights, adding freshness and subtle vibrancy. Typography combines a modern sans-serif font for headings with a monospaced or typewriter-style font for body text, emphasizing clarity and technical precision. The layout is balanced and column-based with generous white space, rounded corners on images and buttons, and a clean navigation system with pill-shaped buttons. Graphic elements are minimal and line-based, supporting the clean and professional aesthetic. Overall, the design communicates a harmonious blend of technology and sustainability, suitable for a wide range of industries focused on innovation and environmental responsibility.",
+    "layout": {
+      "grid": {
+        "margins": "Generous page margins",
+        "padding": "Consistent padding within containers",
+        "compositionApproach": "Column-based",
+        "spacing": {
+          "gaps": "Consistent medium gaps",
+          "rows": "Defined content rows",
+          "columns": "12-column grid",
+          "compositionApproach": "Not specified"
+        }
+      },
+      "layoutDna": {
+        "contrastSpectrum": "Subtle",
+        "densitySpectrum": "Balanced",
+        "textVsImageEmphasis": "Balanced",
+        "complexitySpectrum": "Simple & Clean",
+        "gridAlignmentSpectrum": "Strict Grid",
+        "negativeSpaceUsage": "Generous"
+      }
+    },
+    "components": {
+      "images": "Images have rounded corners to soften the visual impact and integrate smoothly with the overall minimalistic design. They are balanced with text content and sized to maintain harmony within the grid layout.",
+      "buttons": "Primary buttons use the 'primary' color with white text ('primaryForeground'), featuring rounded edges and a solid fill for clear call-to-action emphasis. Secondary buttons or less prominent actions use the 'secondary' background with 'secondaryForeground' text, often outlined or with subtle shadows to maintain hierarchy.",
+      "containers": "Containers use soft rounded corners and subtle background colors like 'secondary' for emphasis. They maintain consistent padding and margins to create a clean, organized structure. Borders are minimal or absent, relying on color and spacing for separation."
+    },
+    "palette": {
+      "colors": {
+        "customColors": [
+          {
+            "name": "foreground",
+            "value": "#0B3D2E"
+          },
+          {
+            "name": "destructive",
+            "value": "#DF3131"
+          },
+          {
+            "name": "destructiveforeground",
+            "value": "#FFFFFF"
+          }
+        ],
+        "background": "#F5F5F0",
+        "secondary": "#C7E6C1",
+        "secondaryForeground": "#0B3D2E",
+        "primaryForeground": "#FFFFFF",
+        "primary": "#0B3D2E"
+      },
+      "paletteUsageGuide": "Use the 'primary' color for all main text elements, headings, icons, and primary buttons to establish brand recognition and ensure readability. The 'secondary' color is ideal for backgrounds of interactive elements such as highlighted job listings and call-to-action buttons, providing a fresh and inviting contrast to the 'primary' color. The 'background' color should be used as the base canvas for pages to maintain a soft, neutral environment that reduces eye strain and enhances content focus. Text on 'primary' backgrounds should use 'primaryForeground' to ensure high contrast and accessibility, while text on 'secondary' backgrounds should use 'secondaryForeground' for clarity. Avoid mixing colors outside this palette to maintain brand consistency and a cohesive visual identity.",
+      "paletteAccessibilityNotes": "The 'primary' color (#0B3D2E) on the 'background' (#F5F5F0) provides excellent contrast exceeding WCAG AA standards for both normal and large text. Text in 'primaryForeground' (#FFFFFF) on 'primary' backgrounds also meets WCAG AA contrast requirements. The 'secondary' color (#C7E6C1) with 'secondaryForeground' (#0B3D2E) ensures sufficient contrast for readability on interactive elements. Overall, the palette supports accessible design for users with visual impairments and maintains legibility across devices."
+    },
+    "typography": {
+      "headings": {
+        "font": {
+          "fontFamily": "work-sans-v2",
+          "role": "Primary Heading Font",
+          "fontJustification": ""
+        },
+        "headingsAccessibilityNotes": "Headings in 'primary' color on 'background' meet WCAG AA contrast standards, ensuring readability for users with visual impairments.",
+        "headingsSimilarFonts": [
+          "raleway",
+          "poppins-v2",
+          "rubik-v2"
+        ],
+        "headingsUsageGuide": "Use the heading font for all major titles and section headers to create a clear visual hierarchy. Italic styles can be applied selectively to emphasize key words or concepts, adding subtle dynamism without compromising readability. Pair headings with the monospaced paragraph font to balance modernity with technical precision. Maintain consistent spacing and avoid overcrowding to preserve the minimalistic aesthetic. Ensure headings use the 'primary' color for strong brand presence and accessibility."
+      },
+      "paragraphs": {
+        "font": {
+          "fontFamily": "azeret-mono",
+          "role": "Main Body Text Font",
+          "fontJustification": ""
+        },
+        "paragraphsUsageGuide": "Use the paragraph font for all body text, captions, and smaller UI text to maintain clarity and a technical feel. The monospaced style supports the brand's technology focus and contrasts well with the sans-serif headings. Text should primarily use the 'primary' color on the 'background' for optimal readability. Maintain adequate line height and spacing to enhance legibility, especially for longer text blocks.",
+        "paragraphsSimilarFonts": [
+          "open sans",
+          "roboto",
+          "nunito sans"
+        ],
+        "paragraphsAccessibilityNotes": "Paragraph text in 'primary' color on 'background' meets WCAG AA contrast requirements, supporting accessible reading experiences."
+      },
+      "customFontFamilies": {},
+      "fontSizes": [
+        {
+          "name": "xs",
+          "size": "0.75rem",
+          "lineHeight": "1.2",
+          "letterSpacing": "0.03em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "sm",
+          "size": "0.875rem",
+          "lineHeight": "1.3",
+          "letterSpacing": "0.02em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "base",
+          "size": "1rem",
+          "lineHeight": "1.5",
+          "letterSpacing": "0.02em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "lg",
+          "size": "1.125rem",
+          "lineHeight": "1.5",
+          "letterSpacing": "0.01em",
+          "fontWeight": "500"
+        },
+        {
+          "name": "xl",
+          "size": "1.25rem",
+          "lineHeight": "1.5",
+          "letterSpacing": "0em",
+          "fontWeight": "600"
+        },
+        {
+          "name": "2xl",
+          "size": "1.5rem",
+          "lineHeight": "1.4",
+          "letterSpacing": "-0.01em",
+          "fontWeight": "600"
+        },
+        {
+          "name": "3xl",
+          "size": "1.875rem",
+          "lineHeight": "1.3",
+          "letterSpacing": "-0.02em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "4xl",
+          "size": "2.25rem",
+          "lineHeight": "1.2",
+          "letterSpacing": "-0.03em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "5xl",
+          "size": "3rem",
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.04em",
+          "fontWeight": "800"
+        },
+        {
+          "name": "6xl",
+          "size": "3.75rem",
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.05em",
+          "fontWeight": "800"
+        },
+        {
+          "name": "7xl",
+          "size": "4.5rem",
+          "lineHeight": "1",
+          "letterSpacing": "-0.06em",
+          "fontWeight": "900"
+        },
+        {
+          "name": "8xl",
+          "size": "6rem",
+          "lineHeight": "1",
+          "letterSpacing": "-0.07em",
+          "fontWeight": "900"
+        },
+        {
+          "name": "9xl",
+          "size": "8rem",
+          "lineHeight": "1",
+          "letterSpacing": "-0.08em",
+          "fontWeight": "900"
+        }
+      ],
+      "welcomeSectionTypography": {
+        "placement": "Top-Third Anchor",
+        "implementation": "The welcome section places the headline and key messaging in the top third of the viewport, aligned left to create a natural reading flow. This placement is visually balanced by a large image on the right with rounded corners, creating a harmonious split layout. The typography uses large, bold headings with italic emphasis on key words to draw attention, supported by smaller, monospaced body text below. Generous white space surrounds the text, enhancing focus and readability while maintaining a clean, modern aesthetic."
+      }
+    },
+    "originImagesUrls": [
+      "https://wixmp-fe53c9ff592a4da924211f23.wixmp.com/uploads/1752411218271-Frame%201707483546.jpg"
+    ]
+  },
+  "attachments": {
+    "contentImagesUrls": [],
+    "inspirationImagesUrls": [
+      "https://wixmp-c562ea68f10846b458285ce5.wixmp.com/scraped-screenshots/screenshot-1772515406163.webp"
+    ]
+  },
+  "status": "READY",
+  "plan": "\n\n```json\n{\n  \"sections\": [\n    {\n      \"id\": \"overview\",\n      \"title\": \"## Overview\",\n      \"content\": \"This site showcases enterprise AI applications and solutions, featuring case studies, product offerings, and consulting services for digital transformation across various industries.\"\n    },\n    {\n      \"id\": \"key-features\",\n      \"title\": \"## Key features\",\n      \"content\": \"- **View AI Applications Listing**: Browse the suite of enterprise AI applications available across different industries.\\n- **View Case Studies Listing**: Explore successful implementation stories from organizations like Shell and the U.S. Air Force.\\n- **View Application Details**: Access detailed information about specific AI applications, their capabilities, and use cases.\\n- **View Case Study Details**: Read in-depth case studies showing proven results and implementation timelines.\\n- **View Services Information**: Learn about consulting and support services for enterprise AI strategy implementation.\\n- **Submit Contact Form**: Request information or consultation about enterprise AI solutions.\",\n      \"metadata\": [\n        { \"id\": \"view-ai-applications-listing\", \"name\": \"View AI Applications Listing\" },\n        { \"id\": \"view-case-studies-listing\", \"name\": \"View Case Studies Listing\" },\n        { \"id\": \"view-application-details\", \"name\": \"View Application Details\" },\n        { \"id\": \"view-case-study-details\", \"name\": \"View Case Study Details\" },\n        { \"id\": \"view-services-information\", \"name\": \"View Services Information\" },\n        { \"id\": \"submit-contact-form\", \"name\": \"Submit Contact Form\" }\n      ]\n    },\n    {\n      \"id\": \"structure\",\n      \"title\": \"## Structure\",\n      \"content\": \"- **Header (Reusable)**: Contains site logo, navigation menu with links to Applications, Case Studies, Services, and Contact pages.\\n- **Footer (Reusable)**: Includes company information, quick links, social media icons, and copyright notice.\\n- **Home Page**: Features hero section highlighting enterprise AI capabilities, overview of application suite, featured case studies, and call-to-action for getting started.\\n- **Applications Page**: Displays the complete listing of AI applications organized by industry, with filtering options and links to detailed application pages.\\n- **Case Studies Page**: Shows successful implementation stories with filtering by industry and solution type, linking to individual case study detail pages.\\n- **Services Page**: Presents consulting and support services information, implementation methodology, and value proposition.\\n- **Contact Page**: Provides contact form for inquiries and consultation requests, along with company contact information.\"\n    }\n  ],\n  \"apps\": [\n    {\n      \"id\": \"wix-cms\",\n      \"keyFeatures\": [\n        { \"id\": \"view-ai-applications-listing\", \"name\": \"View AI Applications Listing\" },\n        { \"id\": \"view-case-studies-listing\", \"name\": \"View Case Studies Listing\" },\n        { \"id\": \"view-application-details\", \"name\": \"View Application Details\" },\n        { \"id\": \"view-case-study-details\", \"name\": \"View Case Study Details\" },\n        { \"id\": \"view-services-information\", \"name\": \"View Services Information\" },\n        { \"id\": \"submit-contact-form\", \"name\": \"Submit Contact Form\" }\n      ]\n    }\n  ],\n  \"version\": \"4.0.1\"\n}\n```"
+}
